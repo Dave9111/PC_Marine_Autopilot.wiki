@@ -1,4 +1,4 @@
-Welcome to the PC_Marine_Autopilot wiki!
+# **Welcome to the PC_Marine_Autopilot wiki!**
 
 The goal of this project will be to create a PC based Marine Autopilot with Node.js and Javascript. 
 
@@ -18,10 +18,11 @@ Using Node.js also has the big advantage of having a huge repository of code tha
 
 People have already done Arduino Autopilots but they usually require chips, soldering, etc and that chases off a lot of software folks. Not everyone wants to be a hardware engineer. Most just want to buy the hardware, plug it together, load software and go. If you need to tie some wires to the hardware, a real terminal strip would be really handy. You probably don't keep wire wrap tools on board?
 
-#Development Environment   
+## Development Environment   
 Originally I was going to develop this with C# and Visual Studio, but after some thought about portability, the future, etc;  I have decided to use Javascript running on Node.js instead.    The reason is that Javascript is by far the most popular programming language right now.  And Node.js can make it local to a PC, Raspberry Pi, a Beagle Bone Black, and likely most popular boards in the future beside running just fine on Windows 10.  
 
-Current plans: I'm going to use a fluxgate compass that I already have. It has an RS232 interface. Eventually it makes sense to setup an inexpensive Arduino Uno or similar with an attached compass chip for mass consumption. Put it in a plastic box and mount it where-ever so it is not tied to any other hardware devices.
+## Current plans
+I'm going to use a fluxgate compass that I already have. It has an RS232 interface. Eventually it makes sense to setup an inexpensive Arduino Uno or similar with an attached compass chip for mass consumption. Put it in a plastic box and mount it where-ever so it is not tied to any other hardware devices.
 
 The Rudder controller will consist of a low cost PLC communicating via Modbus TCP. An Automation Direct Click PLC equipped with an Ethernet port. The PLC will have no, or minimal programming. Basically it will act as a $179 I/O block. It will be able to monitor rudder position via its analog inputs, switch a motor on and off for rudder movement and handle digital inputs and outputs for manual control functions - overrides and on/off functions. The software will not be tied to one and only one PLC. Modbus TCP is a cross platform protocol. There are other PLCs that could be used for the same purpose, such as the Siemens S7-1200.
 
